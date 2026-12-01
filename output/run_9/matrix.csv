@@ -1,0 +1,31 @@
+Doc #,Doc ID,Document name,File,Format,Classification,T01,T02,T03,T04,T05,T06,T07,T08,T09,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25
+1,DOC-060,Vendor Contract Review (Billing),docs/01/VCR_HALDEN_2026-12-01.docx,docx,Confidential,-,Fail,Pass,Pass,-,-,Fail,-,Fail,-,Pass,Pass,Pass,-,Pass,-,-,-,-,-,Fail,Fail,-,-,Fail
+2,DOC-079,Monthly Operations Report (Ledger),docs/02/OPS-REPORT_2026-07.docx,docx,Internal,-,-,-,Pass,-,-,-,-,-,-,-,-,Fail,-,-,-,-,-,-,-,-,-,-,-,-
+3,DOC-048,Vendor Contract Review (Support),docs/03/draft_VCR_HALDEN_2026-12-01.docx,docx,Confidential,Fail,-,Pass,Pass,Fail,-,-,Pass,Fail,Fail,Pass,Fail,Pass,Pass,Fail,-,Pass,Pass,-,-,Fail,Pass,Pass,Pass,-
+4,DOC-035,Annual Performance Review (Billing),docs/04/APR_1233_2025.docx,docx,Restricted,Pass,Pass,-,Pass,Pass,Pass,Fail,Pass,Pass,-,-,Fail,-,Pass,-,-,-,-,-,Fail,Pass,Pass,Fail,Fail,Pass
+5,DOC-018,Vendor Contract Review (Procurement),docs/05/VCR_BRIGHTWATER_2026-12-01.docx,docx,Confidential,-,Pass,-,-,Pass,Pass,Pass,Pass,-,-,Pass,Fail,Pass,Pass,Fail,-,Pass,-,Pass,Pass,Pass,Pass,-,-,-
+6,DOC-024,Vendor Contract Review (Research),docs/06/VCR_MERIDIAN_2026-12-01.docx,docx,Confidential,-,-,Pass,-,-,Pass,-,Pass,-,Pass,-,Pass,-,Pass,-,-,-,-,-,-,-,-,-,-,-
+7,DOC-087,Executive Briefing (Data),docs/07/EXEC-BRIEF_2026-12-01.pptx,pptx,Confidential,-,Pass,-,Fail,Pass,Pass,Pass,Pass,-,Pass,Fail,Pass,-,Pass,Pass,Fail,-,Pass,Fail,Fail,-,Fail,Fail,Fail,Pass
+8,DOC-001,Monthly Operations Report (Payments),docs/08/OPS-REPORT_2026-07.docx,docx,Internal,-,-,Pass,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+9,DOC-044,Project Status Report (People),docs/09/PROJ-STATUS_FOUNDRY_2026-12-01.docx,docx,Internal,Fail,-,-,-,Pass,-,-,-,-,-,-,-,-,-,-,-,Fail,-,Pass,Pass,-,Pass,Fail,Pass,-
+10,DOC-065,Annual Performance Review (Infrastructure),docs/10/APR_4269_2025.docx,docx,Restricted,-,Pass,-,-,-,-,-,-,-,Pass,Fail,Fail,-,-,Pass,-,-,-,Pass,-,-,Pass,Pass,-,-
+11,DOC-100,Quarterly Business Review (Marketing),docs/11/draft_QBR_2026-Q3.pptx,pptx,Confidential,Pass,Pass,Pass,Pass,Fail,Fail,Pass,Pass,Pass,Fail,Fail,Fail,-,Pass,Fail,Fail,Fail,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass
+12,DOC-078,Vendor Contract Review (Telemetry),docs/12/VCR_QUARRY_2026-12-01.docx,docx,Confidential,Pass,Fail,Fail,Fail,Pass,Pass,Pass,Fail,Pass,Pass,Pass,Pass,Fail,Pass,Fail,-,Fail,Fail,Fail,Pass,Pass,Pass,Pass,Pass,Fail
+13,DOC-011,Annual Performance Review (Build),docs/13/APR_6143_2025.docx,docx,Restricted,-,-,-,Fail,Pass,-,Fail,-,Fail,Pass,Pass,-,Pass,Pass,-,-,Fail,Pass,-,-,Pass,Pass,Pass,Pass,-
+14,DOC-043,Monthly Operations Report (Procurement),docs/14/OPS-REPORT_2026-09.docx,docx,Internal,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Pass,-,Fail,-,-,-,-,-
+15,DOC-071,Annual Performance Review (Operations),docs/15/APR_6023_2025.docx,docx,Restricted,-,-,-,Pass,-,-,Pass,-,-,Pass,Pass,-,Pass,-,-,-,-,-,Pass,-,-,-,Pass,-,-
+16,DOC-099,Executive Briefing (Research),docs/16/EXEC-BRIEF_2026-12-01.pptx,pptx,Confidential,-,-,-,Pass,Pass,Pass,-,Pass,-,Fail,Pass,Pass,Fail,-,Pass,-,-,-,-,Fail,-,-,-,-,Fail
+17,DOC-006,Vendor Contract Review (Batch),docs/17/VCR_BRIGHTWATER_2026-12-01.docx,docx,Confidential,-,Pass,-,-,Pass,-,-,Fail,Fail,Pass,Pass,Fail,-,Pass,Fail,-,-,Fail,-,Pass,Fail,Fail,-,-,-
+18,DOC-049,Monthly Operations Report (Research),docs/18/OPS-REPORT_2026-10.docx,docx,Internal,Fail,Pass,-,-,-,-,-,-,Pass,Pass,-,Pass,Fail,-,-,-,-,-,-,-,-,-,-,-,-
+19,DOC-022,Quarterly Business Review (Sales),docs/19/QBR_2026-Q3.pptx,pptx,Confidential,-,-,-,Pass,Pass,Pass,Fail,-,Pass,-,Fail,-,-,Pass,Fail,Pass,Pass,Pass,Pass,Fail,Fail,Pass,-,Pass,Fail
+20,DOC-058,Quarterly Business Review (Search),docs/20/QBR_2026-Q3.pptx,pptx,Confidential,-,-,-,-,-,-,Pass,Pass,-,-,-,-,-,Pass,-,Pass,-,-,-,-,-,-,Pass,Pass,-
+21,DOC-055,Monthly Operations Report (Edge),docs/21/OPS-REPORT_2026-06.docx,docx,Internal,Pass,-,Pass,Fail,-,-,-,-,-,-,-,Pass,-,Pass,-,-,-,Pass,-,-,Fail,Pass,-,-,-
+22,DOC-021,Executive Briefing (Operations),docs/22/draft_EXEC-BRIEF_2026-12-01.pptx,pptx,Confidential,Pass,Fail,-,Fail,Fail,Fail,Pass,Pass,-,-,Fail,-,Pass,Pass,Pass,-,-,-,Pass,-,-,Fail,-,-,-
+23,DOC-082,Quarterly Business Review (Storage),docs/23/QBR_2026-Q3.pptx,pptx,Confidential,-,-,-,-,-,-,-,-,-,-,-,-,-,Fail,-,-,-,-,-,-,-,-,Pass,-,-
+24,DOC-031,Monthly Operations Report (Batch),docs/24/OPS-REPORT_2026-11.docx,docx,Internal,Pass,Fail,-,Fail,Pass,Fail,Fail,Fail,Pass,Pass,Pass,Fail,-,Pass,-,-,-,Pass,Fail,Fail,-,Fail,Pass,Pass,Fail
+25,DOC-007,Monthly Operations Report (Storage),docs/25/OPS-REPORT_2026-10.docx,docx,Internal,Pass,-,Pass,-,-,Pass,Pass,Pass,-,Pass,Pass,Pass,-,-,-,-,-,Pass,-,Pass,Fail,Pass,-,Pass,Pass
+26,DOC-015,Executive Briefing (Infrastructure),docs/26/EXEC-BRIEF_2026-12-01.pptx,pptx,Confidential,-,Fail,-,-,Pass,Pass,-,Fail,Pass,-,Fail,Fail,-,-,-,Fail,Fail,-,Pass,Fail,-,-,-,-,-
+27,DOC-017,Annual Performance Review (Finance),docs/27/APR_6251_2025.docx,docx,Restricted,-,-,-,-,-,-,-,-,-,-,Pass,-,-,-,-,-,Pass,-,-,Pass,-,-,-,-,-
+28,DOC-091,Monthly Operations Report (Customer),docs/28/OPS-REPORT_2026-07.docx,docx,Internal,Pass,-,Pass,-,-,-,-,-,-,-,-,-,-,-,Fail,-,-,-,-,-,-,-,-,Pass,-
+29,DOC-009,Executive Briefing (Notifications),docs/29/EXEC-BRIEF_2026-12-01.pptx,pptx,Confidential,-,-,-,Pass,-,-,-,-,-,-,Fail,-,-,-,-,-,-,-,-,-,-,-,-,Pass,-
+30,DOC-050,Project Status Report (Marketing),docs/30/PROJ-STATUS_EMBER_2026-12-01.docx,docx,Internal,-,-,-,-,-,-,Pass,-,-,-,-,Fail,-,-,-,-,Pass,-,-,-,-,-,-,-,-

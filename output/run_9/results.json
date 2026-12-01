@@ -1,0 +1,1949 @@
+[
+  {
+    "doc_id": "DOC-060",
+    "file": "docs/01/VCR_HALDEN_2026-12-01.docx",
+    "selected": [
+      "T02",
+      "T03",
+      "T04",
+      "T07",
+      "T09",
+      "T11",
+      "T12",
+      "T13",
+      "T15",
+      "T21",
+      "T22",
+      "T25"
+    ],
+    "fault_locations": {
+      "T02": "Core properties: version changed from '1.1' to '0.9'",
+      "T07": "Word: section '3. Service levels', added as the last paragraph of the section",
+      "T09": "Word: section '1. Contract summary' emptied (2 blocks removed, heading kept)",
+      "T21": "Word: page header, 'CONFIDENTIAL' changed to 'PUBLIC'",
+      "T22": "Word: section '4. Risk assessment', added as the last paragraph of the section",
+      "T25": "Core properties: title changed from 'Vendor Contract Review (Billing): Halden Networks Ltd' to ''"
+    },
+    "results": {
+      "T02": {
+        "passed": false,
+        "detail": "version is '0.9', TIDP says '1.1'"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "7 required items in order"
+      },
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": false,
+        "detail": "filler text: ['insert here']"
+      },
+      "T09": {
+        "passed": false,
+        "detail": "empty sections: ['1. Contract summary']"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "header lacks CONFIDENTIAL"
+      },
+      "T22": {
+        "passed": false,
+        "detail": "name Ben Whitcombe"
+      },
+      "T25": {
+        "passed": false,
+        "detail": "title or subject not set"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-079",
+    "file": "docs/02/OPS-REPORT_2026-07.docx",
+    "selected": [
+      "T04",
+      "T13"
+    ],
+    "fault_locations": {
+      "T13": "Word: section '5. Actions', added as the last paragraph of the section"
+    },
+    "results": {
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T13": {
+        "passed": false,
+        "detail": "doubled words: ['The']"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-048",
+    "file": "docs/03/draft_VCR_HALDEN_2026-12-01.docx",
+    "selected": [
+      "T01",
+      "T03",
+      "T04",
+      "T05",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T17",
+      "T18",
+      "T21",
+      "T22",
+      "T23",
+      "T24"
+    ],
+    "fault_locations": {
+      "T01": "Core properties: identifier changed from 'DOC-048' to 'DOC-099'",
+      "T09": "Word: section '3. Service levels' emptied (4 blocks removed, heading kept)",
+      "T10": "Word: table with header 'Term', row 'Payment terms', first column cleared",
+      "T12": "Word: section '5. Compliance', added as the last paragraph of the section",
+      "T15": "Word: section '5. Compliance', added as the last paragraph of the section",
+      "T21": "Word: page header, 'CONFIDENTIAL' changed to 'PUBLIC'",
+      "T05": "File name: 'draft_VCR_HALDEN_2026-12-01.docx' (prefixed with 'draft_' so it no longer matches the pattern)"
+    },
+    "results": {
+      "T01": {
+        "passed": false,
+        "detail": "identifier is 'DOC-099'"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "7 required items in order"
+      },
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T05": {
+        "passed": false,
+        "detail": "'draft_VCR_HALDEN_2026-12-01.docx' does not match 'VCR_<vendor-code>_YYYY-MM-DD.docx'"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T09": {
+        "passed": false,
+        "detail": "empty sections: ['3. Service levels']"
+      },
+      "T10": {
+        "passed": false,
+        "detail": "blank data cell"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "1 figures"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T17": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "2 totals checked"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "header lacks CONFIDENTIAL"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: CONFIDENTIAL"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-035",
+    "file": "docs/04/APR_1233_2025.docx",
+    "selected": [
+      "T01",
+      "T02",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T12",
+      "T14",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T07": "Word: section '2. Competency ratings', added as the last paragraph of the section",
+      "T12": "Word: section '4. Development areas', added as the last paragraph of the section",
+      "T20": "Word: section '7. Sign-off', added as the last paragraph of the section",
+      "T23": "Core properties: keywords changed from 'Classification: RESTRICTED' to 'Classification: PUBLIC'",
+      "T24": "Core properties: author changed from 'Ruth Calloway' to 'Example Co. Document Templates'"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-035"
+      },
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "APR_1233_2025.docx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": false,
+        "detail": "filler text: ['insert here']"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['Section 9']"
+      },
+      "T21": {
+        "passed": true,
+        "detail": "RESTRICTED"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": false,
+        "detail": "keywords are 'Classification: PUBLIC', TIDP says 'Classification: RESTRICTED'"
+      },
+      "T24": {
+        "passed": false,
+        "detail": "template author left in properties"
+      },
+      "T25": {
+        "passed": true,
+        "detail": "0.07 MB"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-018",
+    "file": "docs/05/VCR_BRIGHTWATER_2026-12-01.docx",
+    "selected": [
+      "T02",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T17",
+      "T19",
+      "T20",
+      "T21",
+      "T22"
+    ],
+    "fault_locations": {
+      "T12": "Word: section '6. Recommendation', added as the last paragraph of the section",
+      "T15": "Word: section '4. Risk assessment', added as the last paragraph of the section"
+    },
+    "results": {
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "VCR_BRIGHTWATER_2026-12-01.docx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T17": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": true,
+        "detail": "CONFIDENTIAL"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-024",
+    "file": "docs/06/VCR_MERIDIAN_2026-12-01.docx",
+    "selected": [
+      "T03",
+      "T06",
+      "T08",
+      "T10",
+      "T12",
+      "T14"
+    ],
+    "fault_locations": {},
+    "results": {
+      "T03": {
+        "passed": true,
+        "detail": "7 required items in order"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-087",
+    "file": "docs/07/EXEC-BRIEF_2026-12-01.pptx",
+    "selected": [
+      "T02",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T10",
+      "T11",
+      "T12",
+      "T14",
+      "T15",
+      "T16",
+      "T18",
+      "T19",
+      "T20",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T04": "PowerPoint: new slide 9 'Working notes' added at the end",
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly actual revenue against plan for Foundr' cleared",
+      "T16": "PowerPoint: slide 3 'Situation' body raised to 7 bullets (4 added)",
+      "T19": "PowerPoint: slide 6 'Risks', added as the last bullet",
+      "T20": "PowerPoint: slide 6 'Risks', added as the last bullet",
+      "T22": "PowerPoint: slide 8 'Next steps', added as the last bullet",
+      "T23": "Core properties: keywords changed from 'Classification: CONFIDENTIAL' to 'Classification: PUBLIC'",
+      "T24": "Core properties: author changed from 'Strategy Lead' to 'Example Co. Document Templates'"
+    },
+    "results": {
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Working notes']"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "EXEC-BRIEF_2026-12-01.pptx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T16": {
+        "passed": false,
+        "detail": "slide 4 has 7 bullets"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "1 totals checked"
+      },
+      "T19": {
+        "passed": false,
+        "detail": "bad currency format: ['£4500']"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['slide 14']"
+      },
+      "T22": {
+        "passed": false,
+        "detail": "name Oliver Strand"
+      },
+      "T23": {
+        "passed": false,
+        "detail": "keywords are 'Classification: PUBLIC', TIDP says 'Classification: CONFIDENTIAL'"
+      },
+      "T24": {
+        "passed": false,
+        "detail": "template author left in properties"
+      },
+      "T25": {
+        "passed": true,
+        "detail": "0.11 MB"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-001",
+    "file": "docs/08/OPS-REPORT_2026-07.docx",
+    "selected": [
+      "T03"
+    ],
+    "fault_locations": {},
+    "results": {
+      "T03": {
+        "passed": true,
+        "detail": "6 required items in order"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-044",
+    "file": "docs/09/PROJ-STATUS_FOUNDRY_2026-12-01.docx",
+    "selected": [
+      "T01",
+      "T05",
+      "T17",
+      "T19",
+      "T20",
+      "T22",
+      "T23",
+      "T24"
+    ],
+    "fault_locations": {
+      "T01": "Core properties: identifier changed from 'DOC-044' to 'DOC-099'",
+      "T17": "Word: section '4. Budget', added as the last paragraph of the section",
+      "T23": "Core properties: keywords changed from 'Classification: INTERNAL' to 'Classification: PUBLIC'"
+    },
+    "results": {
+      "T01": {
+        "passed": false,
+        "detail": "identifier is 'DOC-099'"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "PROJ-STATUS_FOUNDRY_2026-12-01.docx"
+      },
+      "T17": {
+        "passed": false,
+        "detail": "bad dates: ['03/04/2026']"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": false,
+        "detail": "keywords are 'Classification: PUBLIC', TIDP says 'Classification: INTERNAL'"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-065",
+    "file": "docs/10/APR_4269_2025.docx",
+    "selected": [
+      "T02",
+      "T10",
+      "T11",
+      "T12",
+      "T15",
+      "T19",
+      "T22",
+      "T23"
+    ],
+    "fault_locations": {
+      "T11": "Word: picture 2 of 2, alt text 'Bar chart of evidence points recorded for three competencies' cleared",
+      "T12": "Word: section '5. Overall rating', added as the last paragraph of the section"
+    },
+    "results": {
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T15": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: RESTRICTED"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-100",
+    "file": "docs/11/draft_QBR_2026-Q3.pptx",
+    "selected": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T06": "PowerPoint: slide 7 'Priorities for next quarter', added as the last bullet",
+      "T10": "PowerPoint slide 6: table with header 'Business line', row 'Support contracts', first column cleared",
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly bookings against plan for Ember across' cleared",
+      "T12": "PowerPoint: slide 6 'Financial results', added as the last bullet",
+      "T15": "PowerPoint: slide 8 'Decisions requested', added as the last bullet",
+      "T16": "PowerPoint: slide 8 'Decisions requested' body raised to 7 bullets (4 added)",
+      "T17": "PowerPoint: slide 3 'Quarter performance', added as the last bullet",
+      "T24": "Core properties: author changed from 'Finance Business Partner' to 'Example Co. Document Templates'",
+      "T05": "File name: 'draft_QBR_2026-Q3.pptx' (prefixed with 'draft_' so it no longer matches the pattern)"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-100"
+      },
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "7 required items in order"
+      },
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T05": {
+        "passed": false,
+        "detail": "'draft_QBR_2026-Q3.pptx' does not match 'QBR_YYYY-QN.pptx'"
+      },
+      "T06": {
+        "passed": false,
+        "detail": "placeholder tokens left: ['[TBD']"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": false,
+        "detail": "blank data cell"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T16": {
+        "passed": false,
+        "detail": "slide 9 has 7 bullets"
+      },
+      "T17": {
+        "passed": false,
+        "detail": "bad dates: ['03/04/2026']"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "1 totals checked"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": true,
+        "detail": "CONFIDENTIAL on every slide"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: CONFIDENTIAL"
+      },
+      "T24": {
+        "passed": false,
+        "detail": "template author left in properties"
+      },
+      "T25": {
+        "passed": true,
+        "detail": "0.10 MB"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-078",
+    "file": "docs/12/VCR_QUARRY_2026-12-01.docx",
+    "selected": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T02": "Core properties: version changed from '1.1' to '0.9'",
+      "T03": "Word: section '5. Compliance' removed (heading and 3 blocks)",
+      "T04": "Word: new heading 'Appendix B: Working notes' added at the end of the document",
+      "T08": "Core properties: author changed from 'Procurement Analyst' to ''",
+      "T13": "Word: section 'Appendix B: Working notes', added as the last paragraph of the section",
+      "T15": "Word: section '1. Contract summary', added as the last paragraph of the section",
+      "T17": "Word: section '4. Risk assessment', added as the last paragraph of the section",
+      "T18": "Word: table with header 'Contract year', total row, column 'Proposed (£)' changed from £606,340.80 to £606,347.80",
+      "T19": "Word: section '3. Service levels', added as the last paragraph of the section",
+      "T25": "Core properties: title changed from 'Vendor Contract Review (Telemetry): Quarry Data Systems Ltd' to ''"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-078"
+      },
+      "T02": {
+        "passed": false,
+        "detail": "version is '0.9', TIDP says '1.1'"
+      },
+      "T03": {
+        "passed": false,
+        "detail": "missing or out of order: '5. Compliance'"
+      },
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Appendix B: Working notes']"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "VCR_QUARRY_2026-12-01.docx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": false,
+        "detail": "core author is empty"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T13": {
+        "passed": false,
+        "detail": "doubled words: ['The']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T17": {
+        "passed": false,
+        "detail": "bad dates: ['03/04/2026']"
+      },
+      "T18": {
+        "passed": false,
+        "detail": "total 606347.8 vs sum 606340.80 in 'Proposed (£)'"
+      },
+      "T19": {
+        "passed": false,
+        "detail": "bad currency format: ['£4500']"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": true,
+        "detail": "CONFIDENTIAL"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: CONFIDENTIAL"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T25": {
+        "passed": false,
+        "detail": "title or subject not set"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-011",
+    "file": "docs/13/APR_6143_2025.docx",
+    "selected": [
+      "T04",
+      "T05",
+      "T07",
+      "T09",
+      "T10",
+      "T11",
+      "T13",
+      "T14",
+      "T17",
+      "T18",
+      "T21",
+      "T22",
+      "T23",
+      "T24"
+    ],
+    "fault_locations": {
+      "T04": "Word: new heading 'Appendix B: Working notes' added at the end of the document",
+      "T07": "Word: section '2. Competency ratings', added as the last paragraph of the section",
+      "T09": "Word: section '1. Objectives achieved' emptied (6 blocks removed, heading kept)",
+      "T17": "Word: section '2. Competency ratings', added as the last paragraph of the section"
+    },
+    "results": {
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Appendix B: Working notes']"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "APR_6143_2025.docx"
+      },
+      "T07": {
+        "passed": false,
+        "detail": "filler text: ['insert here']"
+      },
+      "T09": {
+        "passed": false,
+        "detail": "empty sections: ['1. Objectives achieved']"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "1 figures"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T17": {
+        "passed": false,
+        "detail": "bad dates: ['03/04/2026']"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "0 totals checked"
+      },
+      "T21": {
+        "passed": true,
+        "detail": "RESTRICTED"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: RESTRICTED"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-043",
+    "file": "docs/14/OPS-REPORT_2026-09.docx",
+    "selected": [
+      "T18",
+      "T20"
+    ],
+    "fault_locations": {
+      "T20": "Word: section '1. Summary', added as the last paragraph of the section"
+    },
+    "results": {
+      "T18": {
+        "passed": true,
+        "detail": "3 totals checked"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['Section 9']"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-071",
+    "file": "docs/15/APR_6023_2025.docx",
+    "selected": [
+      "T04",
+      "T07",
+      "T10",
+      "T11",
+      "T13",
+      "T19",
+      "T23"
+    ],
+    "fault_locations": {},
+    "results": {
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: RESTRICTED"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-099",
+    "file": "docs/16/EXEC-BRIEF_2026-12-01.pptx",
+    "selected": [
+      "T04",
+      "T05",
+      "T06",
+      "T08",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T15",
+      "T20",
+      "T25"
+    ],
+    "fault_locations": {
+      "T10": "PowerPoint slide 5: table with header 'Area', row 'Data', first column cleared",
+      "T13": "PowerPoint: slide 2 'Purpose', added as the last bullet",
+      "T20": "PowerPoint: slide 7 'Recommendation', added as the last bullet",
+      "T25": "Core properties: title changed from 'Executive Briefing (Research): Cobalt' to ''"
+    },
+    "results": {
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "EXEC-BRIEF_2026-12-01.pptx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": false,
+        "detail": "blank data cell"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T13": {
+        "passed": false,
+        "detail": "doubled words: ['The']"
+      },
+      "T15": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['slide 14']"
+      },
+      "T25": {
+        "passed": false,
+        "detail": "title or subject not set"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-006",
+    "file": "docs/17/VCR_BRIGHTWATER_2026-12-01.docx",
+    "selected": [
+      "T02",
+      "T05",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T14",
+      "T15",
+      "T18",
+      "T20",
+      "T21",
+      "T22"
+    ],
+    "fault_locations": {
+      "T08": "Core properties: author changed from 'Procurement Analyst' to ''",
+      "T09": "Word: section '7. Approvals' emptied (2 blocks removed, heading kept)",
+      "T12": "Word: section '2. Commercial terms', added as the last paragraph of the section",
+      "T15": "Word: section '5. Compliance', added as the last paragraph of the section",
+      "T18": "Word: table with header 'Contract year', total row, column 'Current (£)' changed from £603,382.60 to £603,389.60",
+      "T21": "Word: page header, 'CONFIDENTIAL' changed to 'PUBLIC'",
+      "T22": "Word: section '5. Compliance', added as the last paragraph of the section"
+    },
+    "results": {
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "VCR_BRIGHTWATER_2026-12-01.docx"
+      },
+      "T08": {
+        "passed": false,
+        "detail": "core author is empty"
+      },
+      "T09": {
+        "passed": false,
+        "detail": "empty sections: ['7. Approvals']"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T18": {
+        "passed": false,
+        "detail": "total 603389.6 vs sum 603382.60 in 'Current (£)'"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "header lacks CONFIDENTIAL"
+      },
+      "T22": {
+        "passed": false,
+        "detail": "name Marcus Bell"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-049",
+    "file": "docs/18/OPS-REPORT_2026-10.docx",
+    "selected": [
+      "T01",
+      "T02",
+      "T09",
+      "T10",
+      "T12",
+      "T13"
+    ],
+    "fault_locations": {
+      "T01": "Core properties: identifier changed from 'DOC-049' to 'DOC-099'",
+      "T13": "Word: section 'Appendix A: Data sources', added as the last paragraph of the section"
+    },
+    "results": {
+      "T01": {
+        "passed": false,
+        "detail": "identifier is 'DOC-099'"
+      },
+      "T02": {
+        "passed": true,
+        "detail": "1.1"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T13": {
+        "passed": false,
+        "detail": "doubled words: ['The']"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-022",
+    "file": "docs/19/QBR_2026-Q3.pptx",
+    "selected": [
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T09",
+      "T11",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T07": "PowerPoint: slide 7 'Priorities for next quarter', added as the last bullet",
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly bookings against plan for Atlas across' cleared",
+      "T15": "PowerPoint: slide 6 'Financial results', added as the last bullet",
+      "T20": "PowerPoint: slide 7 'Priorities for next quarter', added as the last bullet",
+      "T21": "PowerPoint slide 2, footer, 'CONFIDENTIAL' changed to 'PUBLIC'",
+      "T25": "Core properties: title changed from 'Quarterly Business Review (Sales): Atlas' to ''"
+    },
+    "results": {
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "QBR_2026-Q3.pptx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": false,
+        "detail": "filler text: ['insert here']"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T16": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T17": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "1 totals checked"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['slide 14']"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "8 footers for 8 slides, 1 wrong"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T25": {
+        "passed": false,
+        "detail": "title or subject not set"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-058",
+    "file": "docs/20/QBR_2026-Q3.pptx",
+    "selected": [
+      "T07",
+      "T08",
+      "T14",
+      "T16",
+      "T23",
+      "T24"
+    ],
+    "fault_locations": {},
+    "results": {
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T16": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: CONFIDENTIAL"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-055",
+    "file": "docs/21/OPS-REPORT_2026-06.docx",
+    "selected": [
+      "T01",
+      "T03",
+      "T04",
+      "T12",
+      "T14",
+      "T18",
+      "T21",
+      "T22"
+    ],
+    "fault_locations": {
+      "T04": "Word: new heading 'Appendix B: Working notes' added at the end of the document",
+      "T21": "Word: page header, 'INTERNAL' changed to 'PUBLIC'"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-055"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "6 required items in order"
+      },
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Appendix B: Working notes']"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "3 totals checked"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "header lacks INTERNAL"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-021",
+    "file": "docs/22/draft_EXEC-BRIEF_2026-12-01.pptx",
+    "selected": [
+      "T01",
+      "T02",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T11",
+      "T13",
+      "T14",
+      "T15",
+      "T19",
+      "T22"
+    ],
+    "fault_locations": {
+      "T02": "Core properties: version changed from '1.1' to '0.9'",
+      "T04": "PowerPoint: new slide 9 'Working notes' added at the end",
+      "T06": "PowerPoint: slide 4 'Key messages', added as the last bullet",
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly actual revenue against plan for Ember,' cleared",
+      "T22": "PowerPoint: slide 2 'Purpose', added as the last bullet",
+      "T05": "File name: 'draft_EXEC-BRIEF_2026-12-01.pptx' (prefixed with 'draft_' so it no longer matches the pattern)"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-021"
+      },
+      "T02": {
+        "passed": false,
+        "detail": "version is '0.9', TIDP says '1.1'"
+      },
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Working notes']"
+      },
+      "T05": {
+        "passed": false,
+        "detail": "'draft_EXEC-BRIEF_2026-12-01.pptx' does not match 'EXEC-BRIEF_YYYY-MM-DD.pptx'"
+      },
+      "T06": {
+        "passed": false,
+        "detail": "placeholder tokens left: ['[TBD']"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T13": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T15": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T22": {
+        "passed": false,
+        "detail": "name Marcus Bell"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-082",
+    "file": "docs/23/QBR_2026-Q3.pptx",
+    "selected": [
+      "T14",
+      "T23"
+    ],
+    "fault_locations": {
+      "T14": "PowerPoint: slide 5 'Operational metrics', added as the last bullet"
+    },
+    "results": {
+      "T14": {
+        "passed": false,
+        "detail": "'client' for 'customer'"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: CONFIDENTIAL"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-031",
+    "file": "docs/24/OPS-REPORT_2026-11.docx",
+    "selected": [
+      "T01",
+      "T02",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T14",
+      "T18",
+      "T19",
+      "T20",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T02": "Core properties: version changed from '1.1' to '0.9'",
+      "T04": "Word: new heading 'Appendix B: Working notes' added at the end of the document",
+      "T06": "Word: section 'Appendix B: Working notes', added as the last paragraph of the section",
+      "T07": "Word: section 'Appendix B: Working notes', added as the last paragraph of the section",
+      "T08": "Core properties: author changed from 'Operations Manager' to ''",
+      "T12": "Word: section '1. Summary', added as the last paragraph of the section",
+      "T19": "Word: section 'Appendix A: Data sources', added as the last paragraph of the section",
+      "T20": "Word: section '4. Capacity', added as the last paragraph of the section",
+      "T22": "Word: section '2. Key metrics', added as the last paragraph of the section",
+      "T25": "Core properties: title changed from 'Monthly Operations Report (Batch): Build Farm' to ''"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-031"
+      },
+      "T02": {
+        "passed": false,
+        "detail": "version is '0.9', TIDP says '1.1'"
+      },
+      "T04": {
+        "passed": false,
+        "detail": "unexpected: ['Appendix B: Working notes']"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "OPS-REPORT_2026-11.docx"
+      },
+      "T06": {
+        "passed": false,
+        "detail": "placeholder tokens left: ['[TBD']"
+      },
+      "T07": {
+        "passed": false,
+        "detail": "filler text: ['insert here']"
+      },
+      "T08": {
+        "passed": false,
+        "detail": "core author is empty"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T14": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "3 totals checked"
+      },
+      "T19": {
+        "passed": false,
+        "detail": "bad currency format: ['£4500']"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['Section 9']"
+      },
+      "T22": {
+        "passed": false,
+        "detail": "name Ruth Calloway"
+      },
+      "T23": {
+        "passed": true,
+        "detail": "Classification: INTERNAL"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T25": {
+        "passed": false,
+        "detail": "title or subject not set"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-007",
+    "file": "docs/25/OPS-REPORT_2026-10.docx",
+    "selected": [
+      "T01",
+      "T03",
+      "T06",
+      "T07",
+      "T08",
+      "T10",
+      "T11",
+      "T12",
+      "T18",
+      "T20",
+      "T21",
+      "T22",
+      "T24",
+      "T25"
+    ],
+    "fault_locations": {
+      "T21": "Word: page header, 'INTERNAL' changed to 'PUBLIC'"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-007"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "6 required items in order"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T10": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T12": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T18": {
+        "passed": true,
+        "detail": "3 totals checked"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T21": {
+        "passed": false,
+        "detail": "header lacks INTERNAL"
+      },
+      "T22": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T25": {
+        "passed": true,
+        "detail": "0.08 MB"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-015",
+    "file": "docs/26/EXEC-BRIEF_2026-12-01.pptx",
+    "selected": [
+      "T02",
+      "T05",
+      "T06",
+      "T08",
+      "T09",
+      "T11",
+      "T12",
+      "T16",
+      "T17",
+      "T19",
+      "T20"
+    ],
+    "fault_locations": {
+      "T02": "Core properties: version changed from '1.1' to '0.9'",
+      "T08": "Core properties: author changed from 'Strategy Lead' to ''",
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly actual revenue against plan for Beacon' cleared",
+      "T12": "PowerPoint: slide 5 'Financial summary', added as the last bullet",
+      "T16": "PowerPoint: slide 7 'Recommendation' body raised to 7 bullets (6 added)",
+      "T17": "PowerPoint: slide 4 'Key messages', added as the last bullet",
+      "T20": "PowerPoint: slide 8 'Next steps', added as the last bullet"
+    },
+    "results": {
+      "T02": {
+        "passed": false,
+        "detail": "version is '0.9', TIDP says '1.1'"
+      },
+      "T05": {
+        "passed": true,
+        "detail": "EXEC-BRIEF_2026-12-01.pptx"
+      },
+      "T06": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T08": {
+        "passed": false,
+        "detail": "core author is empty"
+      },
+      "T09": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T16": {
+        "passed": false,
+        "detail": "slide 8 has 7 bullets"
+      },
+      "T17": {
+        "passed": false,
+        "detail": "bad dates: ['03/04/2026']"
+      },
+      "T19": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": false,
+        "detail": "unresolved: ['slide 14']"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-017",
+    "file": "docs/27/APR_6251_2025.docx",
+    "selected": [
+      "T11",
+      "T17",
+      "T20"
+    ],
+    "fault_locations": {},
+    "results": {
+      "T11": {
+        "passed": true,
+        "detail": "2 figures"
+      },
+      "T17": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T20": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-091",
+    "file": "docs/28/OPS-REPORT_2026-07.docx",
+    "selected": [
+      "T01",
+      "T03",
+      "T15",
+      "T24"
+    ],
+    "fault_locations": {
+      "T15": "Word: section '2. Key metrics', added as the last paragraph of the section"
+    },
+    "results": {
+      "T01": {
+        "passed": true,
+        "detail": "DOC-091"
+      },
+      "T03": {
+        "passed": true,
+        "detail": "6 required items in order"
+      },
+      "T15": {
+        "passed": false,
+        "detail": "41 words per sentence; Flesch 26"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-009",
+    "file": "docs/29/EXEC-BRIEF_2026-12-01.pptx",
+    "selected": [
+      "T04",
+      "T11",
+      "T24"
+    ],
+    "fault_locations": {
+      "T11": "PowerPoint slide 3, picture alt text 'Line chart of monthly actual revenue against plan for Granit' cleared"
+    },
+    "results": {
+      "T04": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T11": {
+        "passed": false,
+        "detail": "missing ['alt text']"
+      },
+      "T24": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  },
+  {
+    "doc_id": "DOC-050",
+    "file": "docs/30/PROJ-STATUS_EMBER_2026-12-01.docx",
+    "selected": [
+      "T07",
+      "T12",
+      "T17"
+    ],
+    "fault_locations": {
+      "T12": "Word: section '5. Risks and issues', added as the last paragraph of the section"
+    },
+    "results": {
+      "T07": {
+        "passed": true,
+        "detail": "ok"
+      },
+      "T12": {
+        "passed": false,
+        "detail": "unknown words: ['recieve']"
+      },
+      "T17": {
+        "passed": true,
+        "detail": "ok"
+      }
+    }
+  }
+]
